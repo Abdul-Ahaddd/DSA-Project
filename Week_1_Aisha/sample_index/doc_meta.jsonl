@@ -1,0 +1,20 @@
+{"d":130,"t":"How do I write unit tests for legacy code?","s":31,"v":2300,"a":1,"g":["testing","legacy"],"c":"2010-03-12T09:30:00.000Z","len":25,"u":"Priya Nair","x":false}
+{"d":260,"t":"What is the difference between cohesion and coupling?","s":73,"v":14000,"a":2,"g":["object-oriented","design"],"c":"2015-07-16T09:30:00.000Z","len":34,"u":"Chen Wei","x":false}
+{"d":200,"t":"How to design a REST API for versioning?","s":83,"v":15000,"a":2,"g":["api-design","rest"],"c":"2013-01-10T09:30:00.000Z","len":33,"u":"Priya Nair","x":false}
+{"d":140,"t":"Git rebase versus merge for feature branches","s":120,"v":30000,"a":3,"g":["git","version-control"],"c":"2011-04-13T09:30:00.000Z","len":47,"u":"Maria Lopez","x":false}
+{"d":270,"t":"Recursion versus iteration performance","s":29,"v":5200,"a":1,"g":["python","recursion","algorithms"],"c":"2015-08-17T09:30:00.000Z","len":26,"u":"Maria Lopez","x":false}
+{"d":210,"t":"Why is hash table lookup O(1) on average?","s":110,"v":27000,"a":1,"g":["data-structures","algorithms","hash-tables"],"c":"2013-02-11T09:30:00.000Z","len":34,"u":"Maria Lopez","x":false}
+{"d":150,"t":"Is microservices architecture overkill for a small team?","s":95,"v":18000,"a":2,"g":["architecture","microservices"],"c":"2011-05-14T09:30:00.000Z","len":32,"u":"Tom Becker","x":false}
+{"d":280,"t":"Continuous integration for a small project","s":33,"v":3100,"a":1,"g":["continuous-integration","testing"],"c":"2015-09-18T09:30:00.000Z","len":24,"u":"Priya Nair","x":false}
+{"d":220,"t":"Code review checklist for pull requests","s":40,"v":6000,"a":1,"g":["code-review","git"],"c":"2013-03-12T09:30:00.000Z","len":21,"u":"Sara Idris","x":false}
+{"d":160,"t":"What does the .NET garbage collector actually do?","s":58,"v":9000,"a":1,"g":[".net","c#","memory-management"],"c":"2011-06-15T09:30:00.000Z","len":24,"u":"Sara Idris","x":false}
+{"d":290,"t":"How to name boolean variables clearly?","s":21,"v":2900,"a":0,"g":["naming","clean-code"],"c":"2016-01-10T09:30:00.000Z","len":13,"u":"Omar Haddad","x":false}
+{"d":230,"t":"Dependency injection in C# without a framework","s":36,"v":7000,"a":1,"g":["c#","dependency-injection"],"c":"2014-04-13T09:30:00.000Z","len":26,"u":"Omar Haddad","x":false}
+{"d":170,"t":"Agile sprint planning takes too long","s":25,"v":1500,"a":1,"g":["agile","scrum"],"c":"2012-07-16T09:30:00.000Z","len":24,"u":null,"x":false}
+{"d":300,"t":"Stack versus queue: real world uses","s":88,"v":19000,"a":2,"g":["data-structures","algorithms"],"c":"2016-02-11T09:30:00.000Z","len":39,"u":"Chen Wei","x":false}
+{"d":110,"t":"When should I use the singleton pattern?","s":42,"v":5100,"a":2,"g":["design-patterns","object-oriented"],"c":"2010-01-10T09:30:00.000Z","len":40,"u":"Maria Lopez","x":false}
+{"d":240,"t":"Technical debt: how to convince management?","s":52,"v":8000,"a":1,"g":["technical-debt","management"],"c":"2014-05-14T09:30:00.000Z","len":24,"u":null,"x":false}
+{"d":180,"t":"Binary search implementation off by one","s":18,"v":4200,"a":1,"g":["algorithms","python"],"c":"2012-08-17T09:30:00.000Z","len":31,"u":"Chen Wei","x":false}
+{"d":120,"t":"Difference between C++ vector and array?","s":77,"v":12000,"a":2,"g":["c++","data-structures"],"c":"2010-02-11T09:30:00.000Z","len":46,"u":"Chen Wei","x":false}
+{"d":250,"t":"SQL index versus full table scan","s":47,"v":11000,"a":1,"g":["sql","performance"],"c":"2014-06-15T09:30:00.000Z","len":24,"u":"Tom Becker","x":false}
+{"d":190,"t":"Python list vs tuple: which to use?","s":64,"v":22000,"a":2,"g":["python","data-structures"],"c":"2012-09-18T09:30:00.000Z","len":27,"u":"Omar Haddad","x":false}

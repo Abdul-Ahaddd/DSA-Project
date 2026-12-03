@@ -1,0 +1,16 @@
+{
+  "index_version": 1,
+  "tokenizer_version": "1",
+  "stage": "week1_raw",
+  "barrel_size": 2000,
+  "doc_count": 20,
+  "vocab_size": 370,
+  "total_tokens": 594,
+  "avg_doc_len": 29.7,
+  "next_dynamic_doc_id": 1000000000,
+  "checksums": {
+    "inverted_raw.jsonl": "ad575bad53e0d5d4da8644b7d5eb4deb77d450de53be277acc72c859a73f4dda",
+    "lexicon.json": "8a75169e0b80a2dbc431cd72596f2fcd044133b455eded4812ac7806a06f8a89"
+  },
+  "built_at": "2026-11-23T16:40:28+00:00"
+}
