@@ -1,0 +1,2 @@
+# Week 2 uses the Python standard library only (Python >= 3.11).
+# Optional: pytest>=7 (tests also run with: python -m unittest discover -s tests)
