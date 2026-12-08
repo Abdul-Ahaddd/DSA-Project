@@ -1,0 +1,70 @@
+
+=== 'singleton pattern': 26 hits, 1.723 ms, barrels [0, 1]
+    19.756  The Singleton Pattern  | tags=design-patterns,singleton views=4896
+    18.635  Is the singleton pattern prone to thread safety problems?  | tags=object-oriented,multithreading,singleton views=4092
+    17.025  Does my file system implemented using the Composite pattern require a singleton?  | tags=java,design-patterns views=1235
+    15.417  How do I architect an iOS app when multiple view models must know when the model  | tags=ios,mvvm views=1670
+    15.240  Java regex patterns - compile time constants or instance members?  | tags=java,regular-expressions views=14372
+
+=== 'unit testing legacy code': 14 hits, 2.64 ms, barrels [0, 1]
+    23.518  Refactor unit tests?  | tags=unit-testing,legacy-code views=585
+    21.426  Is dependency injection essential for unit testing?  | tags=design-patterns,unit-testing views=49913
+    18.297  Are there any cases when one should not use Test Driven Development?  | tags=testing,unit-testing,tdd views=5870
+    17.261  What would help when refactoring a large method to ensure that I don't break any  | tags=unit-testing,refactoring,legacy,formal-methods views=2014
+    17.189  Is is worth the time to create a list of manual regression tests for a legacy ap  | tags=programming-practices,unit-testing,testing,tdd views=267
+
+=== 'binary search': 20 hits, 1.235 ms, barrels [0, 2]
+    15.530  Recursion without factorial, Fibonacci numbers etc  | tags=recursion views=7355
+    13.823  Sorting : Useful for more than just viewing data?  | tags=javascript,algorithms,functional-programming views=258
+    13.368  Integer Map Algorithm  | tags=algorithms,map,dictionary,lookup views=1318
+    12.935  How can I track down a dependency that is causing an X509TrustManager error with  | tags=debugging,dependencies,dependency-management views=150
+    12.280  Is this a sorting algorithm faster than O(n*log(n))  | tags=algorithms,sorting views=1964
+
+=== 'microservices': 44 hits, 0.84 ms, barrels [7]
+     9.932  Microservices and isolated data storage models  | tags=architecture,data,http,cqrs views=2586
+     9.869  How to share API between microservices?  | tags=design,architecture,microservices,enterprise-architecture views=1933
+     9.836  How to handle db query between two or more microservices with different database  | tags=design,architecture,microservices,enterprise-architecture views=3232
+     9.824  How to handle shared data across microservices?  | tags=design,architecture,microservices views=13974
+     9.483  Microservices inter-communication when response is needed  | tags=microservices views=907
+
+=== 'c++ vector': 24 hits, 0.847 ms, barrels [1, 2]
+    17.418  Why do I need to declare virtual functions as such?  | tags=java,object-oriented,c++,virtual-functions views=1595
+    15.456  Should I use the new C++11 'auto' feature, especially in loops?  | tags=c++,c++11 views=86576
+    13.076  Dynamically generating HTML and CSS  | tags=c++,html,css,web-design views=3551
+    13.019  Class as resource handle & Bad Copy  | tags=c++,class views=1169
+    12.441  Where is the dynamic memory associated with std::bind?  | tags=c++,c++11 views=4639
+
+=== 'python tuple list': 550 hits, 2.211 ms, barrels [0, 1, 8]
+    16.306  Haskell: Data Modeling an Internal App that Interfaces with a 3rd-Party Library?  | tags=haskell,type-systems,data-types views=84
+     8.974  How do Symbol Tables, Lexers and Parsers work together in a modern design?  | tags=compiler,computer-science views=7266
+     6.584  How to name functions with multiple return values  | tags=programming-practices,naming,naming-standards views=3523
+     5.769  Are all the objects in C++ mutable if not stated otherwise?  | tags=c++11,immutability views=7947
+     5.286  Would Python be too slow for client-side use in Browsers?  | tags=javascript,python,browser,client-side views=9546
+
+=== 'dependency injection': 58 hits, 0.79 ms, barrels [0, 1]
+    21.954  Is dependency injection essential for unit testing?  | tags=design-patterns,unit-testing views=49913
+    20.167  What is the difference between Strategy Pattern and Dependency Injection?  | tags=design-patterns views=7792
+    20.122  ASP.NET Core - Is using [FromServices] attribute bad practice?  | tags=c#,asp.net-mvc,dependency-injection views=5467
+    19.815  Should dependency injection be used when there will only ever be one version of   | tags=java,dependency-injection views=910
+    19.042  How to pass a mock object into a class for unit tests  | tags=php,unit-testing,mocking views=4975
+
+=== 'agile scrum': 37 hits, 0.602 ms, barrels [0]
+    22.647  When there are multiple scrum teams, how often should the 'scrum of scrums' meet  | tags=scrum views=965
+    21.829  How many hours a day in a sprint in scrum framework?  | tags=agile,scrum views=2447
+    21.195  Agile scrum - estimate another team's sprint  | tags=agile,scrum,sprint views=230
+    20.516  Should we be documenting our Scrum Retrospective feedback before the Retrospecti  | tags=agile,scrum,scrum-master,retrospective views=1840
+    20.105  Scrum meeting - dealing with the last question  | tags=agile,scrum views=365
+
+=== 'hash table': 11 hits, 1.158 ms, barrels [0, 1]
+    14.504  Integer Map Algorithm  | tags=algorithms,map,dictionary,lookup views=1318
+    13.867  Keep user and user profile in different tables?  | tags=database,database-design views=54286
+    13.464  How would I add up enumerator values such that any combination provides a unique  | tags=c++,clean-code,enum,qt views=1095
+    13.213  Is all permutations of a string a good way to index full text search?  | tags=search,query,indexing views=286
+    11.468  When to use weak references in .Net?  | tags=c#,.net,garbage-collection,weak-references views=31225
+
+=== 'technical debt': 17 hits, 0.888 ms, barrels [0, 2]
+    14.883  How does one meaningfully measure maintainability?  | tags=c#,visual-studio-2010,metrics,maintainability views=9966
+    14.270  Are naming convention guidelines worth caring about?  | tags=c#,coding-standards views=1250
+    13.724  Shared library and modules with versioning  | tags=libraries,modules,modularization views=604
+    12.846  How to create high quality code producing teams? (as a group leader)  | tags=management,team-leader views=555
+    12.735  Is DRY the enemy of software project management?  | tags=design,project-management,estimation,technical-debt views=15607

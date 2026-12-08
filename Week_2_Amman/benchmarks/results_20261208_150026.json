@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-12-08T15:00:26",
+  "index_dir": "D:\\Semester 3\\DSA\\semester project\\Week_1_Aisha\\Week_1_Aisha\\data\\index",
+  "dataset_documents": 64407,
+  "vocabulary": 299245,
+  "barrels": 150,
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "cpu_count": 12,
+    "ram_gb": 7.8,
+    "python": "3.14.10"
+  },
+  "startup_seconds": 0.726,
+  "ram_after_load_mb": {
+    "current": 114.3,
+    "peak": 114.3
+  },
+  "ram_peak_mb": {
+    "current": 162.2,
+    "peak": 178.4
+  },
+  "single_word": {
+    "n": 99,
+    "avg_ms": 22.77,
+    "median_ms": 4.08,
+    "p95_ms": 100.07,
+    "max_ms": 133.32,
+    "band_common": {
+      "n": 33,
+      "avg_ms": 62.71,
+      "median_ms": 50.28,
+      "p95_ms": 121.62,
+      "max_ms": 133.32
+    },
+    "band_medium": {
+      "n": 33,
+      "avg_ms": 4.7,
+      "median_ms": 4.08,
+      "p95_ms": 8.1,
+      "max_ms": 8.89
+    },
+    "band_rare": {
+      "n": 33,
+      "avg_ms": 0.88,
+      "median_ms": 0.92,
+      "p95_ms": 1.54,
+      "max_ms": 1.59
+    }
+  },
+  "five_word_random_doc_terms": {
+    "n": 100,
+    "avg_ms": 101.85,
+    "median_ms": 88.6,
+    "p95_ms": 197.92,
+    "max_ms": 310.88
+  },
+  "five_word_all_common": {
+    "n": 10,
+    "avg_ms": 157.01,
+    "median_ms": 162.51,
+    "p95_ms": 208.02,
+    "max_ms": 208.02
+  },
+  "add_document": {
+    "n": 20,
+    "avg_s": 0.0006,
+    "max_s": 0.0007,
+    "searchable_query_ms": 8.83
+  },
+  "barrel_directory_loads": 200,
+  "term_reads": 651,
+  "targets": {
+    "single_word_<500ms (max)": "PASS",
+    "five_word_<1500ms (max, random)": "PASS",
+    "five_word_<1500ms (max, all common)": "PASS",
+    "add_document_<60s": "PASS",
+    "ram_<2048MB (peak)": "PASS"
+  }
+}
