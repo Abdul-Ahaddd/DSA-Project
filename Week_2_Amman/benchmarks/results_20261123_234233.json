@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-11-23T23:42:33",
+  "index_dir": "..\\..\\Week_1_Aisha\\Week_1_Aisha\\data\\index",
+  "dataset_documents": 64407,
+  "vocabulary": 299245,
+  "barrels": 150,
+  "hardware": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "cpu_count": 12,
+    "ram_gb": 7.8,
+    "python": "3.15.0"
+  },
+  "startup_seconds": 0.636,
+  "ram_after_load_mb": {
+    "current": 111.9,
+    "peak": 111.9
+  },
+  "ram_peak_mb": {
+    "current": 157.8,
+    "peak": 172.5
+  },
+  "single_word": {
+    "n": 99,
+    "avg_ms": 19.76,
+    "median_ms": 4.15,
+    "p95_ms": 87.06,
+    "max_ms": 116.6,
+    "band_common": {
+      "n": 33,
+      "avg_ms": 53.62,
+      "median_ms": 44.91,
+      "p95_ms": 104.48,
+      "max_ms": 116.6
+    },
+    "band_medium": {
+      "n": 33,
+      "avg_ms": 4.82,
+      "median_ms": 4.15,
+      "p95_ms": 8.22,
+      "max_ms": 9.54
+    },
+    "band_rare": {
+      "n": 33,
+      "avg_ms": 0.85,
+      "median_ms": 0.88,
+      "p95_ms": 1.5,
+      "max_ms": 1.63
+    }
+  },
+  "five_word_random_doc_terms": {
+    "n": 100,
+    "avg_ms": 83.05,
+    "median_ms": 71.08,
+    "p95_ms": 153.96,
+    "max_ms": 234.43
+  },
+  "five_word_all_common": {
+    "n": 10,
+    "avg_ms": 124.07,
+    "median_ms": 123.79,
+    "p95_ms": 168.13,
+    "max_ms": 168.13
+  },
+  "add_document": {
+    "n": 20,
+    "avg_s": 0.0005,
+    "max_s": 0.0006,
+    "searchable_query_ms": 7.46
+  },
+  "barrel_directory_loads": 200,
+  "term_reads": 651,
+  "targets": {
+    "single_word_<500ms (max)": "PASS",
+    "five_word_<1500ms (max, random)": "PASS",
+    "five_word_<1500ms (max, all common)": "PASS",
+    "add_document_<60s": "PASS",
+    "ram_<2048MB (peak)": "PASS"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "timestamp": "2026-11-20T05:04:22",
+  "index_dir": "/tmp/s30",
+  "dataset_documents": 30000,
+  "vocabulary": 30023,
+  "barrels": 16,
+  "hardware": {
+    "platform": "Linux-6.18.44-fc-v726-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "cpu_count": 1,
+    "ram_gb": 3.9,
+    "python": "3.12.3"
+  },
+  "startup_seconds": 0.186,
+  "ram_after_load_mb": {
+    "current": 46.9,
+    "peak": 46.9
+  },
+  "ram_peak_mb": {
+    "current": 80.0,
+    "peak": 95.7
+  },
+  "single_word": {
+    "n": 150,
+    "avg_ms": 13.46,
+    "median_ms": 1.11,
+    "p95_ms": 63.16,
+    "max_ms": 106.27,
+    "band_common": {
+      "n": 50,
+      "avg_ms": 38.55,
+      "median_ms": 34.3,
+      "p95_ms": 85.77,
+      "max_ms": 106.27
+    },
+    "band_medium": {
+      "n": 50,
+      "avg_ms": 1.25,
+      "median_ms": 1.11,
+      "p95_ms": 2.06,
+      "max_ms": 2.56
+    },
+    "band_rare": {
+      "n": 50,
+      "avg_ms": 0.57,
+      "median_ms": 0.56,
+      "p95_ms": 0.67,
+      "max_ms": 0.69
+    }
+  },
+  "five_word_random_doc_terms": {
+    "n": 150,
+    "avg_ms": 63.77,
+    "median_ms": 56.91,
+    "p95_ms": 129.93,
+    "max_ms": 223.37
+  },
+  "five_word_all_common": {
+    "n": 15,
+    "avg_ms": 137.83,
+    "median_ms": 134.22,
+    "p95_ms": 228.4,
+    "max_ms": 228.4
+  },
+  "add_document": {
+    "n": 20,
+    "avg_s": 0.0004,
+    "max_s": 0.0006,
+    "searchable_query_ms": 0.18
+  },
+  "barrel_directory_loads": 16,
+  "term_reads": 975,
+  "targets": {
+    "single_word_<500ms (max)": "PASS",
+    "five_word_<1500ms (max, random)": "PASS",
+    "five_word_<1500ms (max, all common)": "PASS",
+    "add_document_<60s": "PASS",
+    "ram_<2048MB (peak)": "PASS"
+  }
+}
