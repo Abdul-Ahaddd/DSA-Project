@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Software Engineering Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" id="brand">Software Engineering Search</a>
+    <nav class="tabs" aria-label="Main">
+      <button type="button" class="tab active" id="tab-search" data-view="search">Search</button>
+      <button type="button" class="tab" id="tab-add" data-view="add">Add document</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= SEARCH ================= -->
+    <section id="view-search">
+      <form id="search-form" class="search-form" role="search" autocomplete="off">
+        <div class="combo">
+          <input id="q" name="q" type="text" maxlength="200" placeholder="Search questions, e.g. git merge, singleton pattern"
+                 aria-label="Search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions">
+          <ul id="suggestions" class="suggestions" role="listbox" hidden></ul>
+        </div>
+        <button type="submit" class="primary" id="search-btn">Search</button>
+      </form>
+      <label class="check"><input type="checkbox" id="semantic" checked> Include related words (semantic search)</label>
+      <div id="related" class="related" hidden></div>
+      <div id="status" class="status" role="status" aria-live="polite"></div>
+      <div id="results"></div>
+      <nav id="pagination" class="pagination" aria-label="Pagination" hidden></nav>
+    </section>
+
+    <!-- ================= DOCUMENT DETAILS ================= -->
+    <section id="view-doc" hidden>
+      <button type="button" id="back-btn" class="link">&larr; Back to results</button>
+      <div id="doc-status" class="status" role="status" aria-live="polite"></div>
+      <article id="doc"></article>
+    </section>
+
+    <!-- ================= ADD DOCUMENT ================= -->
+    <section id="view-add" hidden>
+      <h2>Add a document</h2>
+      <p class="muted">New documents are indexed immediately and become searchable right away.</p>
+      <div class="subtabs">
+        <button type="button" class="subtab active" data-mode="manual">Write it</button>
+        <button type="button" class="subtab" data-mode="json">Upload JSON</button>
+        <button type="button" class="subtab" data-mode="text">Upload text file</button>
+      </div>
+
+      <form id="form-manual" class="card">
+        <label>Title <input id="add-title" type="text" maxlength="300" required></label>
+        <label>Body <textarea id="add-body" rows="8" required></textarea></label>
+        <label>Tags (comma separated) <input id="add-tags" type="text" placeholder="python, git"></label>
+        <label>Your name (optional) <input id="add-author" type="text" maxlength="100"></label>
+        <button type="submit" class="primary">Add document</button>
+      </form>
+
+      <form id="form-json" class="card" hidden>
+        <p class="muted">A .json file with one object or a list of objects:
+          <code>{"title": "...", "body": "...", "tags": ["a","b"], "author_name": "..."}</code> (max 200 documents).</p>
+        <label>JSON file <input id="file-json" type="file" accept=".json,application/json" required></label>
+        <button type="submit" class="primary">Upload and index</button>
+      </form>
+
+      <form id="form-text" class="card" hidden>
+        <p class="muted">A plain .txt file. The first line becomes the title, the whole text the body.</p>
+        <label>Text file <input id="file-text" type="file" accept=".txt,text/plain" required></label>
+        <button type="submit" class="primary">Upload and index</button>
+      </form>
+      <div id="add-status" class="status" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Content from <a href="https://softwareengineering.stackexchange.com" target="_blank" rel="noopener">Software Engineering Stack Exchange</a>,
+       licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.
+       Questions and answers keep their original authors; derived data is shared under the same licence.
+       Documents added through this site are provided by their submitters.</p>
+    <p>CS-250 Data Structures and Algorithms project &middot; custom indexing, barrels, ranking, Trie and GloVe query expansion.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
