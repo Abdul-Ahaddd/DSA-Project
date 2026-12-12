@@ -1,16 +1,14 @@
-# Raw dataset (too big for GitHub, download separately)
-Posts.xml
-Users.xml
-data/
+/Posts.xml
+/Users.xml
+/data/
+Week_*/data/
 *.7z
-
-# Python junk
+*.zip
+deploy/
 __pycache__/
 *.pyc
 .venv/
 venv/
-
-# Editor / OS
 .vscode/
 .idea/
 .DS_Store
