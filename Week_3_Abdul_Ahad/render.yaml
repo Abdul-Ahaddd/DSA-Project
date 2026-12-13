@@ -1,0 +1,24 @@
+# Render "Blueprint" (optional). To use it, copy this file to the REPOSITORY ROOT. Or enter the same values by hand
+# in the Render dashboard (see DEPLOYMENT.md, step 5).
+services:
+  - type: web
+    name: se-search-engine
+    runtime: python
+    plan: free
+    rootDir: Week_3_Abdul_Ahad
+    buildCommand: pip install -r requirements.txt && python scripts/fetch_index.py
+    startCommand: uvicorn app.main:create_app_from_env --factory --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: INDEX_URL          # public URL of index_bundle.zip (GitHub release asset) - set in the dashboard
+        sync: false
+      - key: SE_INDEX_DIR
+        value: data/index
+      - key: SE_GLOVE_PATH
+        value: data/glove_subset.npz
+      - key: SE_PERSIST_DELTA
+        value: "1"
+      - key: SE_AUTOCOMPLETE_MAX_WORDS
+        value: "30000"
