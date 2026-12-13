@@ -1,0 +1,48 @@
+$ python -m src.index_builder --posts sample_data/Posts.xml --users sample_data/Users.xml --out sample_index
+{
+  "doc_count": 20,
+  "vocab_size": 370,
+  "total_tokens": 594,
+  "inverted_terms": 370,
+  "inverted_postings": 450,
+  "seconds_total": 0.499,
+  "peak_rss_mb": 19.8,
+  "inverted_sha256": "8be804f882e6c16d35b043b107f849bf40f44471e934b45f1484035fb7d3fb12",
+  "lexicon_sha256": "8a75169e0b80a2dbc431cd72596f2fcd044133b455eded4812ac7806a06f8a89"
+}
+
+$ python -m src.verify_index sample_index
+OK: index is consistent
+
+$ python -m unittest discover -s tests -v
+test_position_cap_keeps_exact_tf (test_week1.TestAnalysis.test_position_cap_keeps_exact_tf) ... ok
+test_tf_fields_positions (test_week1.TestAnalysis.test_tf_fields_positions) ... ok
+test_chunked_merge_equals_single_chunk (test_week1.TestIndexes.test_chunked_merge_equals_single_chunk) ... ok
+test_document_store (test_week1.TestIndexes.test_document_store) ... ok
+test_forward_shards (test_week1.TestIndexes.test_forward_shards) ... ok
+test_full_consistency_checker (test_week1.TestIndexes.test_full_consistency_checker) ... ok
+test_known_word_postings (test_week1.TestIndexes.test_known_word_postings) ... ok
+test_max_docs (test_week1.TestIndexes.test_max_docs) ... ok
+test_no_temp_files_left (test_week1.TestIndexes.test_no_temp_files_left) ... ok
+test_report (test_week1.TestIndexes.test_report) ... ok
+test_reproducible_build (test_week1.TestIndexes.test_reproducible_build) ... ok
+test_load_errors (test_week1.TestLexicon.test_load_errors) ... ok
+test_unique_ids_and_roundtrip (test_week1.TestLexicon.test_unique_ids_and_roundtrip) ... ok
+test_answers_joined_and_accepted_first (test_week1.TestParsing.test_answers_joined_and_accepted_first) ... ok
+test_bucket_count_does_not_change_content (test_week1.TestParsing.test_bucket_count_does_not_change_content) ... ok
+test_counts_and_ignored_post_types (test_week1.TestParsing.test_counts_and_ignored_post_types) ... ok
+test_metadata_and_author (test_week1.TestParsing.test_metadata_and_author) ... ok
+test_missing_and_malformed_file (test_week1.TestParsing.test_missing_and_malformed_file) ... ok
+test_missing_owner (test_week1.TestParsing.test_missing_owner) ... ok
+test_parse_tags_both_formats (test_week1.TestParsing.test_parse_tags_both_formats) ... ok
+test_private_fields_not_loaded (test_week1.TestParsing.test_private_fields_not_loaded) ... ok
+test_streaming_subset_and_determinism (test_week1.TestParsing.test_streaming_subset_and_determinism) ... ok
+test_empty (test_week1.TestPreprocessing.test_empty) ... ok
+test_software_tokens (test_week1.TestPreprocessing.test_software_tokens) ... ok
+test_stopwords_short_long (test_week1.TestPreprocessing.test_stopwords_short_long) ... ok
+test_strip_html_keeps_code_and_decodes (test_week1.TestPreprocessing.test_strip_html_keeps_code_and_decodes) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.146s
+
+OK
