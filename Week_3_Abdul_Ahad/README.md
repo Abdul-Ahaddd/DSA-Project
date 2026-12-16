@@ -169,3 +169,9 @@ git push -u origin feat/abdul-app      # open a Pull Request; Aisha or Amman rev
 ```
 
 Live demo: https://se-search-engine.onrender.com
+
+Live URL: https://se-search-engine.onrender.com
+Plan: Render Free (512 MB)
+Documents: 64,407
+GloVe file: glove.6B.100d.txt, with the neighbours from Step 2
+The /api/health and /api/stats text, with the credit for GloVe
